@@ -1,0 +1,28 @@
+[
+  {
+    "id": "sofa-01",
+    "name": "Divano",
+    "category": "seating",
+    "file": "/models/sofa-01.glb",
+    "dimensions": {
+      "width": 0.98,
+      "depth": 0.41,
+      "height": 0.46
+    },
+    "placement": "floor",
+    "license": "CC0"
+  },
+  {
+    "id": "table-01",
+    "name": "Tavolino",
+    "category": "tables",
+    "file": "/models/table-01.glb",
+    "dimensions": {
+      "width": 0.661,
+      "depth": 0.4,
+      "height": 0.23
+    },
+    "placement": "floor",
+    "license": "CC0"
+  }
+]

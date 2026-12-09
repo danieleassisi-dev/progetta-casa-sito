@@ -1,0 +1,8 @@
+Decoder Draco servito in locale (nessun CDN), usato da THREE.DRACOLoader per aprire i modelli
+.glb compressi con KHR_draco_mesh_compression.
+
+Copiati da node_modules/draco3dgltf 1.5.9 (Google Draco, licenza Apache-2.0):
+  draco_decoder_gltf_nodejs.js -> draco_wasm_wrapper.js   (build universale: nel browser non usa Node)
+  draco_decoder_gltf.wasm      -> draco_decoder.wasm
+Il testo della licenza è nel file LICENSE di questa cartella.
+I nomi sono quelli che DRACOLoader cerca con setDecoderConfig({ type: 'wasm' }).
