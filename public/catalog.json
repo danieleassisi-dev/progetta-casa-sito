@@ -11,12 +11,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.3,
     "source_dimensions": {
       "width": 0.23,
       "depth": 0.13,
       "height": 0.39
-    }
+    },
+    "elevation": 1.3
   },
   {
     "id": "bathroom-cabinet-drawer",
@@ -48,12 +48,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.1,
     "source_dimensions": {
       "width": 0.301,
       "depth": 0.144,
       "height": 0.435
-    }
+    },
+    "elevation": 1.1
   },
   {
     "id": "bathroom-sink",
@@ -607,12 +607,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.5,
     "source_dimensions": {
       "width": 0.448,
       "depth": 0.134,
       "height": 0.28
-    }
+    },
+    "elevation": 1.5
   },
   {
     "id": "coat-rack-standing",
@@ -644,12 +644,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.282,
       "depth": 0.118,
       "height": 0.028
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "computer-mouse",
@@ -663,12 +663,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.05,
       "depth": 0.085,
       "height": 0.024
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "computer-screen",
@@ -682,12 +682,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.393,
       "depth": 0.104,
       "height": 0.294
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "desk",
@@ -881,12 +881,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.5,
     "source_dimensions": {
       "width": 0.43,
       "depth": 0.285,
       "height": 0.37
-    }
+    },
+    "elevation": 1.5
   },
   {
     "id": "hood-modern",
@@ -900,12 +900,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.45,
     "source_dimensions": {
       "width": 0.43,
       "depth": 0.285,
       "height": 0.4
-    }
+    },
+    "elevation": 1.45
   },
   {
     "id": "kitchen-bar",
@@ -955,12 +955,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.9,
     "source_dimensions": {
       "width": 0.136,
       "depth": 0.109,
       "height": 0.228
-    }
+    },
+    "elevation": 0.9
   },
   {
     "id": "kitchen-cabinet",
@@ -1046,12 +1046,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.45,
     "source_dimensions": {
       "width": 0.43,
       "depth": 0.22,
       "height": 0.39
-    }
+    },
+    "elevation": 1.45
   },
   {
     "id": "kitchen-cabinet-upper-corner",
@@ -1065,12 +1065,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.45,
     "source_dimensions": {
       "width": 0.215,
       "depth": 0.21,
       "height": 0.39
-    }
+    },
+    "elevation": 1.45
   },
   {
     "id": "kitchen-cabinet-upper-double",
@@ -1084,12 +1084,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.45,
     "source_dimensions": {
       "width": 0.43,
       "depth": 0.22,
       "height": 0.39
-    }
+    },
+    "elevation": 1.45
   },
   {
     "id": "kitchen-cabinet-upper-low",
@@ -1103,12 +1103,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.77,
     "source_dimensions": {
       "width": 0.43,
       "depth": 0.22,
       "height": 0.195
-    }
+    },
+    "elevation": 1.77
   },
   {
     "id": "kitchen-coffee-machine",
@@ -1122,12 +1122,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.9,
     "source_dimensions": {
       "width": 0.19,
       "depth": 0.24,
       "height": 0.177
-    }
+    },
+    "elevation": 0.9
   },
   {
     "id": "kitchen-fridge",
@@ -1213,12 +1213,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.9,
     "source_dimensions": {
       "width": 0.29,
       "depth": 0.23,
       "height": 0.18
-    }
+    },
+    "elevation": 0.9
   },
   {
     "id": "kitchen-sink",
@@ -1304,12 +1304,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.152,
       "depth": 0.176,
       "height": 0.314
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "lamp-square-ceiling",
@@ -1359,12 +1359,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.12,
       "depth": 0.12,
       "height": 0.29
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "lamp-wall",
@@ -1378,12 +1378,12 @@
     },
     "placement": "wall",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 1.8,
     "source_dimensions": {
       "width": 0.227,
       "depth": 0.15,
       "height": 0.093
-    }
+    },
+    "elevation": 1.8
   },
   {
     "id": "laptop",
@@ -1397,12 +1397,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.264,
       "depth": 0.24,
       "height": 0.162
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "lounge-chair",
@@ -1740,12 +1740,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.75,
     "source_dimensions": {
       "width": 0.315,
       "depth": 0.098,
       "height": 0.228
-    }
+    },
+    "elevation": 0.75
   },
   {
     "id": "rug-doormat",
@@ -2263,12 +2263,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.5,
     "source_dimensions": {
       "width": 0.685,
       "depth": 0.128,
       "height": 0.455
-    }
+    },
+    "elevation": 0.5
   },
   {
     "id": "television-vintage",
@@ -2282,12 +2282,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.5,
     "source_dimensions": {
       "width": 0.41,
       "depth": 0.27,
       "height": 0.27
-    }
+    },
+    "elevation": 0.5
   },
   {
     "id": "toaster",
@@ -2301,12 +2301,12 @@
     },
     "placement": "floor",
     "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
-    "elevation": 0.9,
     "source_dimensions": {
       "width": 0.188,
       "depth": 0.1,
       "height": 0.13
-    }
+    },
+    "elevation": 0.9
   },
   {
     "id": "toilet",
@@ -2540,6 +2540,975 @@
       "width": 0.39,
       "depth": 0.39,
       "height": 0.94
+    }
+  },
+  {
+    "id": "kk-armchair",
+    "name": "Poltrona · KayKit",
+    "category": "seating",
+    "file": "/models/kk-armchair.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.8,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1.8,
+      "depth": 1.6,
+      "height": 1.224
+    }
+  },
+  {
+    "id": "kk-armchair-pillows",
+    "name": "Poltrona con cuscini · KayKit",
+    "category": "seating",
+    "file": "/models/kk-armchair-pillows.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.8,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1.8,
+      "depth": 1.6,
+      "height": 1.224
+    }
+  },
+  {
+    "id": "kk-bed-double-a",
+    "name": "Letto matrimoniale A · KayKit",
+    "category": "beds",
+    "file": "/models/kk-bed-double-a.glb",
+    "dimensions": {
+      "width": 1.8,
+      "depth": 2.0,
+      "height": 0.65
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3.1,
+      "depth": 3,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-bed-double-b",
+    "name": "Letto matrimoniale B · KayKit",
+    "category": "beds",
+    "file": "/models/kk-bed-double-b.glb",
+    "dimensions": {
+      "width": 1.8,
+      "depth": 2.0,
+      "height": 0.65
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3.1,
+      "depth": 3,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-bed-single-a",
+    "name": "Letto singolo A · KayKit",
+    "category": "beds",
+    "file": "/models/kk-bed-single-a.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 2.0,
+      "height": 0.65
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1.6,
+      "depth": 3,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-bed-single-b",
+    "name": "Letto singolo B · KayKit",
+    "category": "beds",
+    "file": "/models/kk-bed-single-b.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 2.0,
+      "height": 0.65
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1.6,
+      "depth": 3,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-book-set",
+    "name": "Libri · KayKit",
+    "category": "decor",
+    "file": "/models/kk-book-set.glb",
+    "dimensions": {
+      "width": 0.26,
+      "depth": 0.12,
+      "height": 0.17
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.78,
+      "depth": 0.365,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "kk-book-single",
+    "name": "Libro · KayKit",
+    "category": "decor",
+    "file": "/models/kk-book-single.glb",
+    "dimensions": {
+      "width": 0.09,
+      "depth": 0.12,
+      "height": 0.17
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.26,
+      "depth": 0.365,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "kk-cabinet-medium",
+    "name": "Credenza · KayKit",
+    "category": "storage",
+    "file": "/models/kk-cabinet-medium.glb",
+    "dimensions": {
+      "width": 1.4,
+      "depth": 0.55,
+      "height": 0.7
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2,
+      "depth": 1.002,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-cabinet-medium-decorated",
+    "name": "Credenza con oggetti · KayKit",
+    "category": "storage",
+    "file": "/models/kk-cabinet-medium-decorated.glb",
+    "dimensions": {
+      "width": 1.4,
+      "depth": 0.55,
+      "height": 1.25
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2.042,
+      "depth": 1.002,
+      "height": 1.827
+    }
+  },
+  {
+    "id": "kk-cabinet-small",
+    "name": "Mobiletto · KayKit",
+    "category": "storage",
+    "file": "/models/kk-cabinet-small.glb",
+    "dimensions": {
+      "width": 0.7,
+      "depth": 0.55,
+      "height": 0.7
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 1.002,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-cabinet-small-decorated",
+    "name": "Mobiletto con oggetti · KayKit",
+    "category": "storage",
+    "file": "/models/kk-cabinet-small-decorated.glb",
+    "dimensions": {
+      "width": 0.72,
+      "depth": 0.6,
+      "height": 1.12
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1.048,
+      "depth": 1.104,
+      "height": 1.618
+    }
+  },
+  {
+    "id": "kk-cactus-medium-a",
+    "name": "Cactus medio A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-cactus-medium-a.glb",
+    "dimensions": {
+      "width": 0.44,
+      "depth": 0.42,
+      "height": 0.42
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.88,
+      "depth": 0.837,
+      "height": 0.827
+    }
+  },
+  {
+    "id": "kk-cactus-medium-b",
+    "name": "Cactus medio B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-cactus-medium-b.glb",
+    "dimensions": {
+      "width": 0.44,
+      "depth": 0.42,
+      "height": 0.42
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.88,
+      "depth": 0.837,
+      "height": 0.827
+    }
+  },
+  {
+    "id": "kk-cactus-small-a",
+    "name": "Cactus piccolo A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-cactus-small-a.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.25,
+      "height": 0.28
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.5,
+      "height": 0.552
+    }
+  },
+  {
+    "id": "kk-cactus-small-b",
+    "name": "Cactus piccolo B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-cactus-small-b.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.25,
+      "height": 0.28
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.5,
+      "height": 0.552
+    }
+  },
+  {
+    "id": "kk-chair-a",
+    "name": "Sedia A · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-a.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.845,
+      "height": 1.258
+    }
+  },
+  {
+    "id": "kk-chair-a-wood",
+    "name": "Sedia A in legno · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-a-wood.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.845,
+      "height": 1.258
+    }
+  },
+  {
+    "id": "kk-chair-b",
+    "name": "Sedia B · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-b.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.845,
+      "height": 1.258
+    }
+  },
+  {
+    "id": "kk-chair-b-wood",
+    "name": "Sedia B in legno · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-b-wood.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.845,
+      "height": 1.258
+    }
+  },
+  {
+    "id": "kk-chair-c",
+    "name": "Sedia C · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-c.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.56,
+      "height": 0.82
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.936,
+      "height": 1.203
+    }
+  },
+  {
+    "id": "kk-chair-stool",
+    "name": "Sgabello · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-stool.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.4,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.75,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "kk-chair-stool-wood",
+    "name": "Sgabello in legno · KayKit",
+    "category": "seating",
+    "file": "/models/kk-chair-stool-wood.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.4,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.75,
+      "depth": 0.75,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "kk-couch",
+    "name": "Divano · KayKit",
+    "category": "seating",
+    "file": "/models/kk-couch.glb",
+    "dimensions": {
+      "width": 2.0,
+      "depth": 0.95,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 1.6,
+      "height": 1.224
+    }
+  },
+  {
+    "id": "kk-couch-pillows",
+    "name": "Divano con cuscini · KayKit",
+    "category": "seating",
+    "file": "/models/kk-couch-pillows.glb",
+    "dimensions": {
+      "width": 2.0,
+      "depth": 0.95,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 1.6,
+      "height": 1.224
+    }
+  },
+  {
+    "id": "kk-lamp-standing",
+    "name": "Lampada da terra · KayKit",
+    "category": "lighting",
+    "file": "/models/kk-lamp-standing.glb",
+    "dimensions": {
+      "width": 0.55,
+      "depth": 0.55,
+      "height": 1.65
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 2.52
+    }
+  },
+  {
+    "id": "kk-lamp-table",
+    "name": "Lampada da tavolo · KayKit",
+    "category": "lighting",
+    "file": "/models/kk-lamp-table.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.4,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 1.022
+    },
+    "elevation": 0.75
+  },
+  {
+    "id": "kk-pictureframe-large-a",
+    "name": "Quadro grande A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-large-a.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.1,
+      "height": 0.6
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1.01,
+      "depth": 0.2,
+      "height": 1.2
+    },
+    "elevation": 1.4
+  },
+  {
+    "id": "kk-pictureframe-large-b",
+    "name": "Quadro grande B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-large-b.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.1,
+      "height": 0.6
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2,
+      "depth": 0.2,
+      "height": 1.2
+    },
+    "elevation": 1.4
+  },
+  {
+    "id": "kk-pictureframe-medium",
+    "name": "Quadro medio · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-medium.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.1,
+      "height": 0.45
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.7,
+      "depth": 0.2,
+      "height": 0.9
+    },
+    "elevation": 1.45
+  },
+  {
+    "id": "kk-pictureframe-small-a",
+    "name": "Quadretto A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-small-a.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.1,
+      "height": 0.3
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.2,
+      "height": 0.6
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-pictureframe-small-b",
+    "name": "Quadretto B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-small-b.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.1,
+      "height": 0.22
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.7,
+      "depth": 0.2,
+      "height": 0.44
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-pictureframe-small-c",
+    "name": "Quadretto C · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-small-c.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.1,
+      "height": 0.25
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.2,
+      "height": 0.5
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-pictureframe-standing-a",
+    "name": "Cornice da appoggio A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-standing-a.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.19,
+      "height": 0.31
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.379,
+      "height": 0.619
+    },
+    "elevation": 0.75
+  },
+  {
+    "id": "kk-pictureframe-standing-b",
+    "name": "Cornice da appoggio B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pictureframe-standing-b.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.18,
+      "height": 0.24
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.7,
+      "depth": 0.357,
+      "height": 0.468
+    },
+    "elevation": 0.75
+  },
+  {
+    "id": "kk-pillow-a",
+    "name": "Cuscino A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pillow-a.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.35,
+      "height": 0.14
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.65,
+      "depth": 0.5,
+      "height": 0.2
+    }
+  },
+  {
+    "id": "kk-pillow-b",
+    "name": "Cuscino B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-pillow-b.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.35,
+      "height": 0.14
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 0.65,
+      "depth": 0.5,
+      "height": 0.2
+    }
+  },
+  {
+    "id": "kk-rug-oval-a",
+    "name": "Tappeto ovale A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-rug-oval-a.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 0.1
+    }
+  },
+  {
+    "id": "kk-rug-oval-b",
+    "name": "Tappeto ovale B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-rug-oval-b.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 0.1
+    }
+  },
+  {
+    "id": "kk-rug-rectangle-a",
+    "name": "Tappeto rettangolare A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-rug-rectangle-a.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 0.1
+    }
+  },
+  {
+    "id": "kk-rug-rectangle-b",
+    "name": "Tappeto rettangolare B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-rug-rectangle-b.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 0.1
+    }
+  },
+  {
+    "id": "kk-rug-rectangle-stripes-a",
+    "name": "Tappeto a righe A · KayKit",
+    "category": "decor",
+    "file": "/models/kk-rug-rectangle-stripes-a.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 0.1
+    }
+  },
+  {
+    "id": "kk-rug-rectangle-stripes-b",
+    "name": "Tappeto a righe B · KayKit",
+    "category": "decor",
+    "file": "/models/kk-rug-rectangle-stripes-b.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 0.1
+    }
+  },
+  {
+    "id": "kk-shelf-a-big",
+    "name": "Scaffale A grande · KayKit",
+    "category": "storage",
+    "file": "/models/kk-shelf-a-big.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.25,
+      "height": 0.2
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2,
+      "depth": 0.5,
+      "height": 0.4
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-shelf-a-small",
+    "name": "Scaffale A piccolo · KayKit",
+    "category": "storage",
+    "file": "/models/kk-shelf-a-small.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.25,
+      "height": 0.2
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.5,
+      "height": 0.4
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-shelf-b-large",
+    "name": "Scaffale B grande · KayKit",
+    "category": "storage",
+    "file": "/models/kk-shelf-b-large.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.25,
+      "height": 0.2
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2,
+      "depth": 0.5,
+      "height": 0.4
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-shelf-b-large-decorated",
+    "name": "Scaffale B grande con oggetti · KayKit",
+    "category": "storage",
+    "file": "/models/kk-shelf-b-large-decorated.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.25,
+      "height": 0.41
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2,
+      "depth": 0.5,
+      "height": 0.818
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-shelf-b-small",
+    "name": "Scaffale B piccolo · KayKit",
+    "category": "storage",
+    "file": "/models/kk-shelf-b-small.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.25,
+      "height": 0.2
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.5,
+      "height": 0.4
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-shelf-b-small-decorated",
+    "name": "Scaffale B piccolo con oggetti · KayKit",
+    "category": "storage",
+    "file": "/models/kk-shelf-b-small-decorated.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.28,
+      "height": 0.5
+    },
+    "placement": "wall",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.571,
+      "height": 1.012
+    },
+    "elevation": 1.5
+  },
+  {
+    "id": "kk-table-low",
+    "name": "Tavolino basso · KayKit",
+    "category": "tables",
+    "file": "/models/kk-table-low.glb",
+    "dimensions": {
+      "width": 1.1,
+      "depth": 0.7,
+      "height": 0.4
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2.4,
+      "depth": 1.5,
+      "height": 0.5
+    }
+  },
+  {
+    "id": "kk-table-medium",
+    "name": "Tavolo · KayKit",
+    "category": "tables",
+    "file": "/models/kk-table-medium.glb",
+    "dimensions": {
+      "width": 1.2,
+      "depth": 1.2,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 2,
+      "depth": 2,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-table-medium-long",
+    "name": "Tavolo lungo · KayKit",
+    "category": "tables",
+    "file": "/models/kk-table-medium-long.glb",
+    "dimensions": {
+      "width": 1.8,
+      "depth": 1.2,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 3,
+      "depth": 2,
+      "height": 1
+    }
+  },
+  {
+    "id": "kk-table-small",
+    "name": "Tavolino · KayKit",
+    "category": "tables",
+    "file": "/models/kk-table-small.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (KayKit Furniture Bits 1.0, Kay Lousberg)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 1
     }
   }
 ]
