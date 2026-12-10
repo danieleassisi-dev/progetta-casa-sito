@@ -1,16 +1,2093 @@
 [
   {
+    "id": "bathroom-cabinet",
+    "name": "Pensile bagno",
+    "category": "bathroom",
+    "file": "/models/bathroom-cabinet.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.25,
+      "height": 0.7
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.3,
+    "source_dimensions": {
+      "width": 0.23,
+      "depth": 0.13,
+      "height": 0.39
+    }
+  },
+  {
+    "id": "bathroom-cabinet-drawer",
+    "name": "Mobile bagno con cassetti",
+    "category": "bathroom",
+    "file": "/models/bathroom-cabinet-drawer.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.5,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.32,
+      "height": 0.472
+    }
+  },
+  {
+    "id": "bathroom-mirror",
+    "name": "Specchio bagno",
+    "category": "bathroom",
+    "file": "/models/bathroom-mirror.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.2,
+      "height": 0.8
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.1,
+    "source_dimensions": {
+      "width": 0.301,
+      "depth": 0.144,
+      "height": 0.435
+    }
+  },
+  {
+    "id": "bathroom-sink",
+    "name": "Lavabo a colonna",
+    "category": "bathroom",
+    "file": "/models/bathroom-sink.glb",
+    "dimensions": {
+      "width": 0.55,
+      "depth": 0.45,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.34,
+      "depth": 0.29,
+      "height": 0.56
+    }
+  },
+  {
+    "id": "bathroom-sink-square",
+    "name": "Lavabo con mobile",
+    "category": "bathroom",
+    "file": "/models/bathroom-sink-square.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.45,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.3,
+      "height": 0.58
+    }
+  },
+  {
+    "id": "bathtub",
+    "name": "Vasca da bagno",
+    "category": "bathroom",
+    "file": "/models/bathtub.glb",
+    "dimensions": {
+      "width": 1.7,
+      "depth": 0.75,
+      "height": 0.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.19,
+      "depth": 0.56,
+      "height": 0.42
+    }
+  },
+  {
+    "id": "bear",
+    "name": "Orsacchiotto",
+    "category": "decor",
+    "file": "/models/bear.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.2,
+      "height": 0.35
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.39,
+      "depth": 0.248,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "bed-bunk",
+    "name": "Letto a castello",
+    "category": "beds",
+    "file": "/models/bed-bunk.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 2.05,
+      "height": 1.6
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.571,
+      "depth": 1.095,
+      "height": 0.85
+    }
+  },
+  {
+    "id": "bed-double",
+    "name": "Letto matrimoniale",
+    "category": "beds",
+    "file": "/models/bed-double.glb",
+    "dimensions": {
+      "width": 1.7,
+      "depth": 2.1,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.956,
+      "depth": 1.125,
+      "height": 0.375
+    }
+  },
+  {
+    "id": "bed-single",
+    "name": "Letto singolo",
+    "category": "beds",
+    "file": "/models/bed-single.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 2.05,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.571,
+      "depth": 1.125,
+      "height": 0.375
+    }
+  },
+  {
+    "id": "bench",
+    "name": "Panca",
+    "category": "seating",
+    "file": "/models/bench.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.4,
+      "height": 0.94
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.2,
+      "height": 0.47
+    }
+  },
+  {
+    "id": "bench-cushion",
+    "name": "Panca con cuscino",
+    "category": "seating",
+    "file": "/models/bench-cushion.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.4,
+      "height": 0.92
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.2,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "bench-cushion-low",
+    "name": "Pouf basso",
+    "category": "seating",
+    "file": "/models/bench-cushion-low.glb",
+    "dimensions": {
+      "width": 0.84,
+      "depth": 0.44,
+      "height": 0.4
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.42,
+      "depth": 0.22,
+      "height": 0.2
+    }
+  },
+  {
+    "id": "bookcase-closed",
+    "name": "Libreria chiusa",
+    "category": "storage",
+    "file": "/models/bookcase-closed.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.35,
+      "height": 1.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.25,
+      "height": 0.85
+    }
+  },
+  {
+    "id": "bookcase-closed-doors",
+    "name": "Libreria con ante",
+    "category": "storage",
+    "file": "/models/bookcase-closed-doors.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.4,
+      "height": 1.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.25,
+      "height": 0.85
+    }
+  },
+  {
+    "id": "bookcase-closed-wide",
+    "name": "Libreria larga",
+    "category": "storage",
+    "file": "/models/bookcase-closed-wide.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 0.35,
+      "height": 1.7
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.8,
+      "depth": 0.25,
+      "height": 0.79
+    }
+  },
+  {
+    "id": "bookcase-open",
+    "name": "Libreria a giorno",
+    "category": "storage",
+    "file": "/models/bookcase-open.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.35,
+      "height": 1.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.25,
+      "height": 0.88
+    }
+  },
+  {
+    "id": "bookcase-open-low",
+    "name": "Libreria bassa",
+    "category": "storage",
+    "file": "/models/bookcase-open-low.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.35,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.25,
+      "height": 0.4
+    }
+  },
+  {
+    "id": "books",
+    "name": "Libri",
+    "category": "decor",
+    "file": "/models/books.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.19,
+      "height": 0.21
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.15,
+      "depth": 0.095,
+      "height": 0.104
+    }
+  },
+  {
+    "id": "cabinet-bed",
+    "name": "Comodino",
+    "category": "storage",
+    "file": "/models/cabinet-bed.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.4,
+      "height": 0.5
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.266,
+      "depth": 0.215,
+      "height": 0.233
+    }
+  },
+  {
+    "id": "cabinet-bed-drawer",
+    "name": "Comodino con cassetti",
+    "category": "storage",
+    "file": "/models/cabinet-bed-drawer.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.4,
+      "height": 0.55
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.266,
+      "depth": 0.217,
+      "height": 0.263
+    }
+  },
+  {
+    "id": "cabinet-bed-drawer-table",
+    "name": "Comodino con lampada",
+    "category": "storage",
+    "file": "/models/cabinet-bed-drawer-table.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.4,
+      "height": 0.55
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.266,
+      "depth": 0.217,
+      "height": 0.263
+    }
+  },
+  {
+    "id": "cabinet-television",
+    "name": "Mobile TV",
+    "category": "storage",
+    "file": "/models/cabinet-television.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 0.45,
+      "height": 0.5
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.8,
+      "depth": 0.25,
+      "height": 0.31
+    }
+  },
+  {
+    "id": "cabinet-television-doors",
+    "name": "Mobile TV con ante",
+    "category": "storage",
+    "file": "/models/cabinet-television-doors.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 0.45,
+      "height": 0.5
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.8,
+      "depth": 0.26,
+      "height": 0.31
+    }
+  },
+  {
+    "id": "cardboard-box-closed",
+    "name": "Scatola chiusa",
+    "category": "decor",
+    "file": "/models/cardboard-box-closed.glb",
+    "dimensions": {
+      "width": 0.42,
+      "depth": 0.42,
+      "height": 0.56
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.212,
+      "depth": 0.212,
+      "height": 0.281
+    }
+  },
+  {
+    "id": "cardboard-box-open",
+    "name": "Scatola aperta",
+    "category": "decor",
+    "file": "/models/cardboard-box-open.glb",
+    "dimensions": {
+      "width": 0.74,
+      "depth": 0.43,
+      "height": 0.56
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.372,
+      "depth": 0.213,
+      "height": 0.281
+    }
+  },
+  {
+    "id": "ceiling-fan",
+    "name": "Ventilatore a soffitto",
+    "category": "lighting",
+    "file": "/models/ceiling-fan.glb",
+    "dimensions": {
+      "width": 0.91,
+      "depth": 1.05,
+      "height": 0.27
+    },
+    "placement": "ceiling",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.455,
+      "depth": 0.525,
+      "height": 0.134
+    }
+  },
+  {
+    "id": "chair",
+    "name": "Sedia",
+    "category": "seating",
+    "file": "/models/chair.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.47
+    }
+  },
+  {
+    "id": "chair-cushion",
+    "name": "Sedia con cuscino",
+    "category": "seating",
+    "file": "/models/chair-cushion.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "chair-desk",
+    "name": "Sedia da scrivania",
+    "category": "office",
+    "file": "/models/chair-desk.glb",
+    "dimensions": {
+      "width": 0.65,
+      "depth": 0.65,
+      "height": 1.0
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.335,
+      "depth": 0.314,
+      "height": 0.608
+    }
+  },
+  {
+    "id": "chair-modern-cushion",
+    "name": "Sedia moderna",
+    "category": "seating",
+    "file": "/models/chair-modern-cushion.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "chair-modern-frame-cushion",
+    "name": "Sedia moderna con telaio",
+    "category": "seating",
+    "file": "/models/chair-modern-frame-cushion.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "chair-rounded",
+    "name": "Sedia arrotondata",
+    "category": "seating",
+    "file": "/models/chair-rounded.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.5,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.455
+    }
+  },
+  {
+    "id": "coat-rack",
+    "name": "Appendiabiti a muro",
+    "category": "storage",
+    "file": "/models/coat-rack.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.2,
+      "height": 0.4
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.5,
+    "source_dimensions": {
+      "width": 0.448,
+      "depth": 0.134,
+      "height": 0.28
+    }
+  },
+  {
+    "id": "coat-rack-standing",
+    "name": "Appendiabiti a piantana",
+    "category": "storage",
+    "file": "/models/coat-rack-standing.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.5,
+      "height": 1.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.273,
+      "depth": 0.273,
+      "height": 0.77
+    }
+  },
+  {
+    "id": "computer-keyboard",
+    "name": "Tastiera",
+    "category": "electronics",
+    "file": "/models/computer-keyboard.glb",
+    "dimensions": {
+      "width": 0.45,
+      "depth": 0.15,
+      "height": 0.03
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.282,
+      "depth": 0.118,
+      "height": 0.028
+    }
+  },
+  {
+    "id": "computer-mouse",
+    "name": "Mouse",
+    "category": "electronics",
+    "file": "/models/computer-mouse.glb",
+    "dimensions": {
+      "width": 0.06,
+      "depth": 0.11,
+      "height": 0.04
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.05,
+      "depth": 0.085,
+      "height": 0.024
+    }
+  },
+  {
+    "id": "computer-screen",
+    "name": "Monitor",
+    "category": "electronics",
+    "file": "/models/computer-screen.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.2,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.393,
+      "depth": 0.104,
+      "height": 0.294
+    }
+  },
+  {
+    "id": "desk",
+    "name": "Scrivania",
+    "category": "office",
+    "file": "/models/desk.glb",
+    "dimensions": {
+      "width": 1.4,
+      "depth": 0.7,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.734,
+      "depth": 0.392,
+      "height": 0.384
+    }
+  },
+  {
+    "id": "desk-corner",
+    "name": "Scrivania angolare",
+    "category": "office",
+    "file": "/models/desk-corner.glb",
+    "dimensions": {
+      "width": 1.4,
+      "depth": 1.65,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.974,
+      "depth": 0.974,
+      "height": 0.384
+    }
+  },
+  {
+    "id": "doorway",
+    "name": "Vano porta",
+    "category": "architecture",
+    "file": "/models/doorway.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.2,
+      "height": 2.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.486,
+      "depth": 0.113,
+      "height": 1.01
+    }
+  },
+  {
+    "id": "doorway-front",
+    "name": "Porta d'ingresso",
+    "category": "architecture",
+    "file": "/models/doorway-front.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.2,
+      "height": 2.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.486,
+      "depth": 0.113,
+      "height": 1.01
+    }
+  },
+  {
+    "id": "doorway-open",
+    "name": "Porta aperta",
+    "category": "architecture",
+    "file": "/models/doorway-open.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.12,
+      "height": 2.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.486,
+      "depth": 0.089,
+      "height": 1.01
+    }
+  },
+  {
+    "id": "dryer",
+    "name": "Asciugatrice",
+    "category": "appliances",
+    "file": "/models/dryer.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.39,
+      "depth": 0.38,
+      "height": 0.47
+    }
+  },
+  {
+    "id": "floor-corner",
+    "name": "Pavimento angolo",
+    "category": "architecture",
+    "file": "/models/floor-corner.glb",
+    "dimensions": {
+      "width": 1.1,
+      "depth": 1.1,
+      "height": 0.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.55,
+      "depth": 0.55,
+      "height": 0.05
+    }
+  },
+  {
+    "id": "floor-corner-round",
+    "name": "Pavimento angolo tondo",
+    "category": "architecture",
+    "file": "/models/floor-corner-round.glb",
+    "dimensions": {
+      "width": 1.1,
+      "depth": 1.1,
+      "height": 0.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.55,
+      "depth": 0.55,
+      "height": 0.05
+    }
+  },
+  {
+    "id": "floor-full",
+    "name": "Pavimento",
+    "category": "architecture",
+    "file": "/models/floor-full.glb",
+    "dimensions": {
+      "width": 2,
+      "depth": 2,
+      "height": 0.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 0.05
+    }
+  },
+  {
+    "id": "floor-half",
+    "name": "Mezzo pavimento",
+    "category": "architecture",
+    "file": "/models/floor-half.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 2,
+      "height": 0.1
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 1,
+      "height": 0.05
+    }
+  },
+  {
+    "id": "hood-large",
+    "name": "Cappa grande",
+    "category": "kitchen",
+    "file": "/models/hood-large.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.5,
+      "height": 0.65
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.5,
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.285,
+      "height": 0.37
+    }
+  },
+  {
+    "id": "hood-modern",
+    "name": "Cappa moderna",
+    "category": "kitchen",
+    "file": "/models/hood-modern.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.5,
+      "height": 0.7
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.45,
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.285,
+      "height": 0.4
+    }
+  },
+  {
+    "id": "kitchen-bar",
+    "name": "Bancone",
+    "category": "kitchen",
+    "file": "/models/kitchen-bar.glb",
+    "dimensions": {
+      "width": 0.86,
+      "depth": 0.42,
+      "height": 0.84
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.21,
+      "height": 0.42
+    }
+  },
+  {
+    "id": "kitchen-bar-end",
+    "name": "Testata bancone",
+    "category": "kitchen",
+    "file": "/models/kitchen-bar-end.glb",
+    "dimensions": {
+      "width": 0.2,
+      "depth": 0.42,
+      "height": 0.84
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.102,
+      "depth": 0.21,
+      "height": 0.42
+    }
+  },
+  {
+    "id": "kitchen-blender",
+    "name": "Frullatore",
+    "category": "kitchen",
+    "file": "/models/kitchen-blender.glb",
+    "dimensions": {
+      "width": 0.15,
+      "depth": 0.15,
+      "height": 0.35
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.9,
+    "source_dimensions": {
+      "width": 0.136,
+      "depth": 0.109,
+      "height": 0.228
+    }
+  },
+  {
+    "id": "kitchen-cabinet",
+    "name": "Mobile base cucina",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.45,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "kitchen-cabinet-corner-inner",
+    "name": "Mobile base angolare",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-corner-inner.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.9,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.46,
+      "depth": 0.46,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "kitchen-cabinet-corner-round",
+    "name": "Mobile base angolo tondo",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-corner-round.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.45,
+      "depth": 0.45,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "kitchen-cabinet-drawer",
+    "name": "Mobile base con cassetti",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-drawer.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.45,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "kitchen-cabinet-upper",
+    "name": "Pensile cucina",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-upper.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.35,
+      "height": 0.72
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.45,
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.22,
+      "height": 0.39
+    }
+  },
+  {
+    "id": "kitchen-cabinet-upper-corner",
+    "name": "Pensile angolare",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-upper-corner.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.35,
+      "height": 0.72
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.45,
+    "source_dimensions": {
+      "width": 0.215,
+      "depth": 0.21,
+      "height": 0.39
+    }
+  },
+  {
+    "id": "kitchen-cabinet-upper-double",
+    "name": "Pensile doppio",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-upper-double.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.35,
+      "height": 0.72
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.45,
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.22,
+      "height": 0.39
+    }
+  },
+  {
+    "id": "kitchen-cabinet-upper-low",
+    "name": "Pensile basso",
+    "category": "kitchen",
+    "file": "/models/kitchen-cabinet-upper-low.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.35,
+      "height": 0.4
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.77,
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.22,
+      "height": 0.195
+    }
+  },
+  {
+    "id": "kitchen-coffee-machine",
+    "name": "Macchina del caffè",
+    "category": "kitchen",
+    "file": "/models/kitchen-coffee-machine.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.35,
+      "height": 0.35
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.9,
+    "source_dimensions": {
+      "width": 0.19,
+      "depth": 0.24,
+      "height": 0.177
+    }
+  },
+  {
+    "id": "kitchen-fridge",
+    "name": "Frigorifero",
+    "category": "appliances",
+    "file": "/models/kitchen-fridge.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.55,
+      "height": 1.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.292,
+      "height": 0.92
+    }
+  },
+  {
+    "id": "kitchen-fridge-built-in",
+    "name": "Frigorifero da incasso",
+    "category": "appliances",
+    "file": "/models/kitchen-fridge-built-in.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 1.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.45,
+      "height": 0.869
+    }
+  },
+  {
+    "id": "kitchen-fridge-large",
+    "name": "Frigorifero americano",
+    "category": "appliances",
+    "file": "/models/kitchen-fridge-large.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.75,
+      "height": 1.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.52,
+      "depth": 0.406,
+      "height": 0.92
+    }
+  },
+  {
+    "id": "kitchen-fridge-small",
+    "name": "Frigorifero piccolo",
+    "category": "appliances",
+    "file": "/models/kitchen-fridge-small.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.45,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.292,
+      "height": 0.6
+    }
+  },
+  {
+    "id": "kitchen-microwave",
+    "name": "Microonde",
+    "category": "appliances",
+    "file": "/models/kitchen-microwave.glb",
+    "dimensions": {
+      "width": 0.5,
+      "depth": 0.35,
+      "height": 0.3
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.9,
+    "source_dimensions": {
+      "width": 0.29,
+      "depth": 0.23,
+      "height": 0.18
+    }
+  },
+  {
+    "id": "kitchen-sink",
+    "name": "Mobile lavello",
+    "category": "kitchen",
+    "file": "/models/kitchen-sink.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.45,
+      "height": 0.49
+    }
+  },
+  {
+    "id": "kitchen-stove",
+    "name": "Cucina a gas",
+    "category": "kitchen",
+    "file": "/models/kitchen-stove.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.45,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "kitchen-stove-electric",
+    "name": "Piano a induzione",
+    "category": "kitchen",
+    "file": "/models/kitchen-stove-electric.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.43,
+      "depth": 0.45,
+      "height": 0.45
+    }
+  },
+  {
+    "id": "lamp-round-floor",
+    "name": "Lampada da terra tonda",
+    "category": "lighting",
+    "file": "/models/lamp-round-floor.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.35,
+      "height": 1.7
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.152,
+      "depth": 0.176,
+      "height": 0.86
+    }
+  },
+  {
+    "id": "lamp-round-table",
+    "name": "Lampada da tavolo tonda",
+    "category": "lighting",
+    "file": "/models/lamp-round-table.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.25,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.152,
+      "depth": 0.176,
+      "height": 0.314
+    }
+  },
+  {
+    "id": "lamp-square-ceiling",
+    "name": "Lampada a sospensione",
+    "category": "lighting",
+    "file": "/models/lamp-square-ceiling.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.3,
+      "height": 0.5
+    },
+    "placement": "ceiling",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.12,
+      "depth": 0.12,
+      "height": 0.23
+    }
+  },
+  {
+    "id": "lamp-square-floor",
+    "name": "Lampada da terra",
+    "category": "lighting",
+    "file": "/models/lamp-square-floor.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.3,
+      "height": 1.7
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.12,
+      "depth": 0.12,
+      "height": 0.86
+    }
+  },
+  {
+    "id": "lamp-square-table",
+    "name": "Lampada da tavolo",
+    "category": "lighting",
+    "file": "/models/lamp-square-table.glb",
+    "dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.12,
+      "depth": 0.12,
+      "height": 0.29
+    }
+  },
+  {
+    "id": "lamp-wall",
+    "name": "Applique",
+    "category": "lighting",
+    "file": "/models/lamp-wall.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.2,
+      "height": 0.15
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 1.8,
+    "source_dimensions": {
+      "width": 0.227,
+      "depth": 0.15,
+      "height": 0.093
+    }
+  },
+  {
+    "id": "laptop",
+    "name": "Portatile",
+    "category": "electronics",
+    "file": "/models/laptop.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.25,
+      "height": 0.25
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.264,
+      "depth": 0.24,
+      "height": 0.162
+    }
+  },
+  {
+    "id": "lounge-chair",
+    "name": "Poltrona",
+    "category": "seating",
+    "file": "/models/lounge-chair.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.8,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.49,
+      "depth": 0.41,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "lounge-chair-relax",
+    "name": "Poltrona relax",
+    "category": "seating",
+    "file": "/models/lounge-chair-relax.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 1.1,
+      "height": 1.05
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.49,
+      "depth": 0.675,
+      "height": 0.63
+    }
+  },
+  {
+    "id": "lounge-design-chair",
+    "name": "Poltrona di design",
+    "category": "seating",
+    "file": "/models/lounge-design-chair.glb",
+    "dimensions": {
+      "width": 0.95,
+      "depth": 0.8,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.73,
+      "depth": 0.41,
+      "height": 0.4
+    }
+  },
+  {
+    "id": "lounge-design-sofa",
+    "name": "Divano di design",
+    "category": "seating",
+    "file": "/models/lounge-design-sofa.glb",
+    "dimensions": {
+      "width": 2.2,
+      "depth": 0.85,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.12,
+      "depth": 0.41,
+      "height": 0.4
+    }
+  },
+  {
+    "id": "lounge-design-sofa-corner",
+    "name": "Divano angolare di design",
+    "category": "seating",
+    "file": "/models/lounge-design-sofa-corner.glb",
+    "dimensions": {
+      "width": 2.7,
+      "depth": 2.7,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.35,
+      "depth": 1.35,
+      "height": 0.4
+    }
+  },
+  {
     "id": "sofa-01",
     "name": "Divano",
     "category": "seating",
     "file": "/models/sofa-01.glb",
     "dimensions": {
+      "width": 2.0,
+      "depth": 0.85,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
       "width": 0.98,
       "depth": 0.41,
       "height": 0.46
+    }
+  },
+  {
+    "id": "lounge-sofa-corner",
+    "name": "Divano angolare",
+    "category": "seating",
+    "file": "/models/lounge-sofa-corner.glb",
+    "dimensions": {
+      "width": 2.2,
+      "depth": 2.2,
+      "height": 0.9
     },
     "placement": "floor",
-    "license": "CC0"
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.98,
+      "depth": 0.98,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "lounge-sofa-long",
+    "name": "Divano con chaise longue",
+    "category": "seating",
+    "file": "/models/lounge-sofa-long.glb",
+    "dimensions": {
+      "width": 2.2,
+      "depth": 1.7,
+      "height": 0.9
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.98,
+      "depth": 0.82,
+      "height": 0.46
+    }
+  },
+  {
+    "id": "lounge-sofa-ottoman",
+    "name": "Pouf",
+    "category": "seating",
+    "file": "/models/lounge-sofa-ottoman.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.8,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.44,
+      "depth": 0.45,
+      "height": 0.23
+    }
+  },
+  {
+    "id": "paneling",
+    "name": "Perlinatura",
+    "category": "architecture",
+    "file": "/models/paneling.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.06,
+      "height": 1.19
+    },
+    "placement": "wall",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.03,
+      "height": 0.595
+    }
+  },
+  {
+    "id": "pillow",
+    "name": "Cuscino",
+    "category": "decor",
+    "file": "/models/pillow.glb",
+    "dimensions": {
+      "width": 0.46,
+      "depth": 0.18,
+      "height": 0.44
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.23,
+      "depth": 0.088,
+      "height": 0.222
+    }
+  },
+  {
+    "id": "pillow-blue",
+    "name": "Cuscino blu",
+    "category": "decor",
+    "file": "/models/pillow-blue.glb",
+    "dimensions": {
+      "width": 0.46,
+      "depth": 0.13,
+      "height": 0.26
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.23,
+      "depth": 0.063,
+      "height": 0.129
+    }
+  },
+  {
+    "id": "pillow-blue-long",
+    "name": "Cuscino blu lungo",
+    "category": "decor",
+    "file": "/models/pillow-blue-long.glb",
+    "dimensions": {
+      "width": 1.03,
+      "depth": 0.18,
+      "height": 0.44
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.517,
+      "depth": 0.088,
+      "height": 0.222
+    }
+  },
+  {
+    "id": "pillow-long",
+    "name": "Cuscino lungo",
+    "category": "decor",
+    "file": "/models/pillow-long.glb",
+    "dimensions": {
+      "width": 0.77,
+      "depth": 0.18,
+      "height": 0.44
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.387,
+      "depth": 0.088,
+      "height": 0.222
+    }
+  },
+  {
+    "id": "plant-small1",
+    "name": "Piantina 1",
+    "category": "decor",
+    "file": "/models/plant-small1.glb",
+    "dimensions": {
+      "width": 0.19,
+      "depth": 0.19,
+      "height": 0.28
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.095,
+      "depth": 0.095,
+      "height": 0.14
+    }
+  },
+  {
+    "id": "plant-small2",
+    "name": "Piantina 2",
+    "category": "decor",
+    "file": "/models/plant-small2.glb",
+    "dimensions": {
+      "width": 0.19,
+      "depth": 0.19,
+      "height": 0.28
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.095,
+      "depth": 0.095,
+      "height": 0.14
+    }
+  },
+  {
+    "id": "plant-small3",
+    "name": "Piantina 3",
+    "category": "decor",
+    "file": "/models/plant-small3.glb",
+    "dimensions": {
+      "width": 0.2,
+      "depth": 0.17,
+      "height": 0.29
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.098,
+      "depth": 0.085,
+      "height": 0.145
+    }
+  },
+  {
+    "id": "potted-plant",
+    "name": "Pianta in vaso",
+    "category": "decor",
+    "file": "/models/potted-plant.glb",
+    "dimensions": {
+      "width": 0.42,
+      "depth": 0.48,
+      "height": 1.31
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.212,
+      "depth": 0.241,
+      "height": 0.654
+    }
+  },
+  {
+    "id": "radio",
+    "name": "Radio",
+    "category": "electronics",
+    "file": "/models/radio.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.12,
+      "height": 0.2
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.75,
+    "source_dimensions": {
+      "width": 0.315,
+      "depth": 0.098,
+      "height": 0.228
+    }
+  },
+  {
+    "id": "rug-doormat",
+    "name": "Zerbino",
+    "category": "decor",
+    "file": "/models/rug-doormat.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.4,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.429,
+      "depth": 0.237,
+      "height": 0.01
+    }
+  },
+  {
+    "id": "rug-rectangle",
+    "name": "Tappeto rettangolare",
+    "category": "decor",
+    "file": "/models/rug-rectangle.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.4,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.57,
+      "depth": 0.92,
+      "height": 0.01
+    }
+  },
+  {
+    "id": "rug-round",
+    "name": "Tappeto rotondo",
+    "category": "decor",
+    "file": "/models/rug-round.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.92,
+      "depth": 0.92,
+      "height": 0.01
+    }
+  },
+  {
+    "id": "rug-rounded",
+    "name": "Tappeto ovale",
+    "category": "decor",
+    "file": "/models/rug-rounded.glb",
+    "dimensions": {
+      "width": 2.4,
+      "depth": 1.4,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.57,
+      "depth": 0.92,
+      "height": 0.01
+    }
+  },
+  {
+    "id": "rug-square",
+    "name": "Tappeto quadrato",
+    "category": "decor",
+    "file": "/models/rug-square.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 1.6,
+      "height": 0.01
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.904,
+      "depth": 0.92,
+      "height": 0.01
+    }
+  },
+  {
+    "id": "shower",
+    "name": "Box doccia",
+    "category": "bathroom",
+    "file": "/models/shower.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 1.0,
+      "height": 2.0
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.562,
+      "depth": 0.582,
+      "height": 1.094
+    }
+  },
+  {
+    "id": "shower-round",
+    "name": "Box doccia tondo",
+    "category": "bathroom",
+    "file": "/models/shower-round.glb",
+    "dimensions": {
+      "width": 0.9,
+      "depth": 0.9,
+      "height": 2.0
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.562,
+      "depth": 0.562,
+      "height": 1.094
+    }
+  },
+  {
+    "id": "side-table",
+    "name": "Tavolino di servizio",
+    "category": "tables",
+    "file": "/models/side-table.glb",
+    "dimensions": {
+      "width": 0.7,
+      "depth": 0.35,
+      "height": 0.5
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.534,
+      "depth": 0.22,
+      "height": 0.384
+    }
+  },
+  {
+    "id": "side-table-drawers",
+    "name": "Tavolino con cassetti",
+    "category": "tables",
+    "file": "/models/side-table-drawers.glb",
+    "dimensions": {
+      "width": 0.7,
+      "depth": 0.35,
+      "height": 0.5
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.534,
+      "depth": 0.222,
+      "height": 0.384
+    }
+  },
+  {
+    "id": "speaker",
+    "name": "Cassa acustica",
+    "category": "electronics",
+    "file": "/models/speaker.glb",
+    "dimensions": {
+      "width": 0.25,
+      "depth": 0.25,
+      "height": 1.0
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.148,
+      "depth": 0.148,
+      "height": 0.636
+    }
+  },
+  {
+    "id": "speaker-small",
+    "name": "Cassa piccola",
+    "category": "electronics",
+    "file": "/models/speaker-small.glb",
+    "dimensions": {
+      "width": 0.2,
+      "depth": 0.2,
+      "height": 0.35
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.148,
+      "depth": 0.133,
+      "height": 0.298
+    }
+  },
+  {
+    "id": "stairs",
+    "name": "Scala",
+    "category": "architecture",
+    "file": "/models/stairs.glb",
+    "dimensions": {
+      "width": 3.65,
+      "depth": 1.58,
+      "height": 2.68
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.823,
+      "depth": 0.79,
+      "height": 1.34
+    }
+  },
+  {
+    "id": "stairs-corner",
+    "name": "Scala ad angolo",
+    "category": "architecture",
+    "file": "/models/stairs-corner.glb",
+    "dimensions": {
+      "width": 3.55,
+      "depth": 2.85,
+      "height": 2.68
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.774,
+      "depth": 1.426,
+      "height": 1.34
+    }
+  },
+  {
+    "id": "stairs-open",
+    "name": "Scala aperta",
+    "category": "architecture",
+    "file": "/models/stairs-open.glb",
+    "dimensions": {
+      "width": 3.65,
+      "depth": 1.58,
+      "height": 2.68
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.823,
+      "depth": 0.79,
+      "height": 1.34
+    }
+  },
+  {
+    "id": "stairs-open-single",
+    "name": "Scala aperta singola",
+    "category": "architecture",
+    "file": "/models/stairs-open-single.glb",
+    "dimensions": {
+      "width": 3.65,
+      "depth": 1.58,
+      "height": 2.68
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1.823,
+      "depth": 0.79,
+      "height": 1.34
+    }
+  },
+  {
+    "id": "stool-bar",
+    "name": "Sgabello alto",
+    "category": "seating",
+    "file": "/models/stool-bar.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.4,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.265,
+      "depth": 0.23,
+      "height": 0.435
+    }
+  },
+  {
+    "id": "stool-bar-square",
+    "name": "Sgabello quadrato",
+    "category": "seating",
+    "file": "/models/stool-bar-square.glb",
+    "dimensions": {
+      "width": 0.35,
+      "depth": 0.35,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.153,
+      "depth": 0.148,
+      "height": 0.405
+    }
+  },
+  {
+    "id": "table",
+    "name": "Tavolo",
+    "category": "tables",
+    "file": "/models/table.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.841,
+      "depth": 0.447,
+      "height": 0.327
+    }
+  },
+  {
+    "id": "table-cloth",
+    "name": "Tavolo con tovaglia",
+    "category": "tables",
+    "file": "/models/table-cloth.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.841,
+      "depth": 0.447,
+      "height": 0.327
+    }
   },
   {
     "id": "table-01",
@@ -18,11 +2095,451 @@
     "category": "tables",
     "file": "/models/table-01.glb",
     "dimensions": {
+      "width": 1.2,
+      "depth": 0.6,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
       "width": 0.661,
       "depth": 0.4,
       "height": 0.23
+    }
+  },
+  {
+    "id": "table-coffee-glass",
+    "name": "Tavolino in vetro",
+    "category": "tables",
+    "file": "/models/table-coffee-glass.glb",
+    "dimensions": {
+      "width": 1.2,
+      "depth": 0.6,
+      "height": 0.45
     },
     "placement": "floor",
-    "license": "CC0"
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.661,
+      "depth": 0.4,
+      "height": 0.23
+    }
+  },
+  {
+    "id": "table-coffee-glass-square",
+    "name": "Tavolino quadrato in vetro",
+    "category": "tables",
+    "file": "/models/table-coffee-glass-square.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.8,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.4,
+      "height": 0.23
+    }
+  },
+  {
+    "id": "table-coffee-square",
+    "name": "Tavolino quadrato",
+    "category": "tables",
+    "file": "/models/table-coffee-square.glb",
+    "dimensions": {
+      "width": 0.8,
+      "depth": 0.8,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.4,
+      "depth": 0.4,
+      "height": 0.23
+    }
+  },
+  {
+    "id": "table-cross",
+    "name": "Tavolo da pranzo",
+    "category": "tables",
+    "file": "/models/table-cross.glb",
+    "dimensions": {
+      "width": 1.8,
+      "depth": 0.95,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.852,
+      "depth": 0.447,
+      "height": 0.347
+    }
+  },
+  {
+    "id": "table-cross-cloth",
+    "name": "Tavolo da pranzo con tovaglia",
+    "category": "tables",
+    "file": "/models/table-cross-cloth.glb",
+    "dimensions": {
+      "width": 1.8,
+      "depth": 0.95,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.852,
+      "depth": 0.447,
+      "height": 0.347
+    }
+  },
+  {
+    "id": "table-glass",
+    "name": "Tavolo in vetro",
+    "category": "tables",
+    "file": "/models/table-glass.glb",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 0.9,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.841,
+      "depth": 0.447,
+      "height": 0.327
+    }
+  },
+  {
+    "id": "table-round",
+    "name": "Tavolo rotondo",
+    "category": "tables",
+    "file": "/models/table-round.glb",
+    "dimensions": {
+      "width": 1.1,
+      "depth": 1.3,
+      "height": 0.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.693,
+      "depth": 0.8,
+      "height": 0.367
+    }
+  },
+  {
+    "id": "television-antenna",
+    "name": "Antenna TV",
+    "category": "electronics",
+    "file": "/models/television-antenna.glb",
+    "dimensions": {
+      "width": 0.53,
+      "depth": 0.16,
+      "height": 0.21
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.265,
+      "depth": 0.08,
+      "height": 0.103
+    }
+  },
+  {
+    "id": "television-modern",
+    "name": "Televisore",
+    "category": "electronics",
+    "file": "/models/television-modern.glb",
+    "dimensions": {
+      "width": 1.25,
+      "depth": 0.25,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.5,
+    "source_dimensions": {
+      "width": 0.685,
+      "depth": 0.128,
+      "height": 0.455
+    }
+  },
+  {
+    "id": "television-vintage",
+    "name": "Televisore vintage",
+    "category": "electronics",
+    "file": "/models/television-vintage.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.5,
+      "height": 0.45
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.5,
+    "source_dimensions": {
+      "width": 0.41,
+      "depth": 0.27,
+      "height": 0.27
+    }
+  },
+  {
+    "id": "toaster",
+    "name": "Tostapane",
+    "category": "kitchen",
+    "file": "/models/toaster.glb",
+    "dimensions": {
+      "width": 0.3,
+      "depth": 0.2,
+      "height": 0.2
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "elevation": 0.9,
+    "source_dimensions": {
+      "width": 0.188,
+      "depth": 0.1,
+      "height": 0.13
+    }
+  },
+  {
+    "id": "toilet",
+    "name": "WC",
+    "category": "bathroom",
+    "file": "/models/toilet.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.65,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.313,
+      "depth": 0.477,
+      "height": 0.451
+    }
+  },
+  {
+    "id": "toilet-square",
+    "name": "WC quadrato",
+    "category": "bathroom",
+    "file": "/models/toilet-square.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.6,
+      "height": 0.8
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.304,
+      "depth": 0.387,
+      "height": 0.451
+    }
+  },
+  {
+    "id": "trashcan",
+    "name": "Pattumiera",
+    "category": "kitchen",
+    "file": "/models/trashcan.glb",
+    "dimensions": {
+      "width": 0.4,
+      "depth": 0.35,
+      "height": 0.7
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.208,
+      "depth": 0.234,
+      "height": 0.428
+    }
+  },
+  {
+    "id": "wall",
+    "name": "Muro",
+    "category": "architecture",
+    "file": "/models/wall.glb",
+    "dimensions": {
+      "width": 2,
+      "depth": 0.1,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.05,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-corner",
+    "name": "Muro angolo",
+    "category": "architecture",
+    "file": "/models/wall-corner.glb",
+    "dimensions": {
+      "width": 1.1,
+      "depth": 1.1,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.55,
+      "depth": 0.55,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-corner-rond",
+    "name": "Muro angolo tondo",
+    "category": "architecture",
+    "file": "/models/wall-corner-rond.glb",
+    "dimensions": {
+      "width": 1.1,
+      "depth": 1.1,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.55,
+      "depth": 0.55,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-doorway",
+    "name": "Muro con porta",
+    "category": "architecture",
+    "file": "/models/wall-doorway.glb",
+    "dimensions": {
+      "width": 2,
+      "depth": 0.18,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.089,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-doorway-wide",
+    "name": "Muro con porta larga",
+    "category": "architecture",
+    "file": "/models/wall-doorway-wide.glb",
+    "dimensions": {
+      "width": 2,
+      "depth": 0.18,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.089,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-half",
+    "name": "Mezzo muro",
+    "category": "architecture",
+    "file": "/models/wall-half.glb",
+    "dimensions": {
+      "width": 1.0,
+      "depth": 0.1,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.5,
+      "depth": 0.05,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-window",
+    "name": "Muro con finestra",
+    "category": "architecture",
+    "file": "/models/wall-window.glb",
+    "dimensions": {
+      "width": 2,
+      "depth": 0.18,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.089,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "wall-window-slide",
+    "name": "Muro con finestra scorrevole",
+    "category": "architecture",
+    "file": "/models/wall-window-slide.glb",
+    "dimensions": {
+      "width": 2,
+      "depth": 0.18,
+      "height": 2.58
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 1,
+      "depth": 0.089,
+      "height": 1.29
+    }
+  },
+  {
+    "id": "washer",
+    "name": "Lavatrice",
+    "category": "appliances",
+    "file": "/models/washer.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 0.85
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.39,
+      "depth": 0.39,
+      "height": 0.47
+    }
+  },
+  {
+    "id": "washer-dryer-stacked",
+    "name": "Lavatrice e asciugatrice",
+    "category": "appliances",
+    "file": "/models/washer-dryer-stacked.glb",
+    "dimensions": {
+      "width": 0.6,
+      "depth": 0.6,
+      "height": 1.75
+    },
+    "placement": "floor",
+    "license": "CC0 (Kenney Furniture Kit 2.0, kenney.nl)",
+    "source_dimensions": {
+      "width": 0.39,
+      "depth": 0.39,
+      "height": 0.94
+    }
   }
 ]
