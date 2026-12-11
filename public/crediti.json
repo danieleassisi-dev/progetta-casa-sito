@@ -29,6 +29,22 @@
     },
     {
       "sezione": "Librerie",
+      "titolo": "three-gpu-pathtracer 0.0.23 (foto realistiche)",
+      "autore": "Garrett Johnson",
+      "url": "https://github.com/gkjohnson/three-gpu-pathtracer",
+      "licenza": "MIT",
+      "licenza_url": "https://github.com/gkjohnson/three-gpu-pathtracer/blob/main/LICENSE"
+    },
+    {
+      "sezione": "Librerie",
+      "titolo": "three-mesh-bvh 0.8.3",
+      "autore": "Garrett Johnson",
+      "url": "https://github.com/gkjohnson/three-mesh-bvh",
+      "licenza": "MIT",
+      "licenza_url": "https://github.com/gkjohnson/three-mesh-bvh/blob/master/LICENSE"
+    },
+    {
+      "sezione": "Librerie",
       "titolo": "Draco 3D Data Compression (decoder)",
       "autore": "Google LLC / The Draco Authors",
       "url": "https://github.com/google/draco",
