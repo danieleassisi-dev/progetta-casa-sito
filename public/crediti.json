@@ -77,6 +77,15 @@
       "licenza_url": "https://www.apache.org/licenses/LICENSE-2.0"
     },
     {
+      "sezione": "Servizi",
+      "titolo": "Firebase AI Logic con Gemini (riconoscimento di frutti e targhette dalle foto)",
+      "autore": "Google LLC",
+      "url": "https://firebase.google.com/docs/ai-logic",
+      "licenza": "Termini di servizio di Google / Firebase",
+      "licenza_url": "https://firebase.google.com/terms",
+      "nota": "Le foto inviate per il riconoscimento sono elaborate dal servizio di Google; nulla viene inviato se non si usa «Riconosci da fotocamera»."
+    },
+    {
       "sezione": "Mappe e dati",
       "titolo": "Edifici, strade, aree verdi, indirizzi e ricerca luoghi (Overpass, Nominatim)",
       "autore": "© OpenStreetMap contributors",
