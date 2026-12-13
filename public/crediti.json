@@ -20,6 +20,60 @@
       "nota": "Pubblico dominio: la citazione non è obbligatoria, ma l'autore la apprezza."
     },
     {
+      "sezione": "Texture e cieli",
+      "titolo": "Texture «Laminate Floor 02» (dettagli del parquet)",
+      "autore": "Charlotte Baglioni, Dario Barresi",
+      "url": "https://polyhaven.com/a/laminate_floor_02",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Poly Haven, pubblico dominio: la citazione non è obbligatoria, ma è gradita."
+    },
+    {
+      "sezione": "Texture e cieli",
+      "titolo": "Texture «White Plaster 02» (intonaco delle pareti)",
+      "autore": "Rob Tuytel",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Poly Haven, pubblico dominio: la citazione non è obbligatoria, ma è gradita."
+    },
+    {
+      "sezione": "Texture e cieli",
+      "titolo": "Texture «Marble 01» (marmo)",
+      "autore": "Rob Tuytel",
+      "url": "https://polyhaven.com/a/marble_01",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Poly Haven, pubblico dominio: la citazione non è obbligatoria, ma è gradita."
+    },
+    {
+      "sezione": "Texture e cieli",
+      "titolo": "Texture «Painted Concrete» (resina e microcemento)",
+      "autore": "Dimitrios Savva, Dario Barresi",
+      "url": "https://polyhaven.com/a/painted_concrete",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Poly Haven, pubblico dominio: la citazione non è obbligatoria, ma è gradita."
+    },
+    {
+      "sezione": "Texture e cieli",
+      "titolo": "Cielo HDRI «Kloofendal 48d Partly Cloudy (Pure Sky)»",
+      "autore": "Greg Zaal, Jarod Guest",
+      "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Poly Haven, pubblico dominio: la citazione non è obbligatoria, ma è gradita."
+    },
+    {
+      "sezione": "Texture e cieli",
+      "titolo": "Cielo HDRI «Overcast Soil (Pure Sky)»",
+      "autore": "Sergej Majboroda, Jarod Guest",
+      "url": "https://polyhaven.com/a/overcast_soil_puresky",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Poly Haven, pubblico dominio: la citazione non è obbligatoria, ma è gradita."
+    },
+    {
       "sezione": "Librerie",
       "titolo": "three.js",
       "autore": "three.js authors",
