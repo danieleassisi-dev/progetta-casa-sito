@@ -20,6 +20,52 @@
       "nota": "Pubblico dominio: la citazione non è obbligatoria, ma l'autore la apprezza."
     },
     {
+      "sezione": "Modelli 3D",
+      "titolo": "Sanitari, docce, pergole, piscine, tubi e strisce LED",
+      "autore": "Progetta Casa 3D Asset Builder",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Pubblico dominio, preparati apposta per questa app.",
+      "ids": [
+        "wc-vaso-classico",
+        "wc-filo-muro-ovale",
+        "wc-sospeso-ovale",
+        "wc-filo-muro-squadrato",
+        "piatto-doccia-quadrato-80",
+        "piatto-doccia-rettangolare-120x80",
+        "box-doccia-solo-vetro-walkin",
+        "box-doccia-vetro-L",
+        "box-doccia-doppio-scorrevole",
+        "box-doccia-triplo-scorrevole",
+        "pergola-bioclimatica-alluminio",
+        "pergola-teli-scorrevoli",
+        "pergola-barre-fisse-legno",
+        "piscina-rettangolare-interrata",
+        "piscina-fuoriterra-terrazzo",
+        "minipiscina-idromassaggio",
+        "tubo-idraulico-dritto-1m",
+        "tubo-pluviale-verticale-2m",
+        "raccordo-curva-90",
+        "raccordo-braga-45",
+        "raccordo-T-90",
+        "striscia-led-calda-1m",
+        "striscia-led-neutra-1m",
+        "striscia-led-fredda-1m"
+      ]
+    },
+    {
+      "sezione": "Modelli 3D",
+      "titolo": "Elementi di struttura (palo di rinforzo, modulo di pavimento sopraelevato)",
+      "autore": "Progetta Casa 3D Asset Builder",
+      "licenza": "CC0 1.0",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nota": "Pubblico dominio, preparati apposta per questa app.",
+      "ids": [
+        "palo-rinforzo-acciaio",
+        "modulo-pavimento-sopraelevato"
+      ]
+    },
+    {
       "sezione": "Texture e cieli",
       "titolo": "Texture «Laminate Floor 02» (dettagli del parquet)",
       "autore": "Charlotte Baglioni, Dario Barresi",
